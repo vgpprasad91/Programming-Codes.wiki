@@ -7,4 +7,4 @@ Exceptions that can occur ( Maximum care should be taken for these run time exce
 
 1. NumberFormatException - can occur when converting string to a Number
 2. ArrayIndexOutOfBoundsException - Can occur when comparing the values in an array.
-3. No such element exception - Thrown by the nextElement method of an Enumeration to indicate that there are no more elements in the enumeration.
+3. No such element exception - Thrown by the nextElement method of an Enumeration to indicate that there are no more elements in the enumeration. ( Use while(file.hasNext()) )
